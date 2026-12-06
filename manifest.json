@@ -1,0 +1,13 @@
+{
+  "source_fingerprint": "8faec9fa911a3b75cb1568b0ebadebd17a9693e74c8dfb9fb8f3a8b9a16f9d73",
+  "product": "GastroPedidos",
+  "version": "23.1.0",
+  "source_contract": "operations-v1",
+  "mode": "local-browser-presentation",
+  "backend": false,
+  "files": {
+    "demo.js": "cb64bd8a35265452a57d4a35eb6d77dee4bce31d4e1033098dadabb1c4c3c25e",
+    "demo.css": "55301e22748e11aeb24134d24e9210d67cf39b57fcd2fa8e6ab376a8bd1b24db",
+    "favicon.svg": "8509ca4868ac96e3df8265c26b2033e04258b2765b15b0875a92677ea27f98b3"
+  }
+}
