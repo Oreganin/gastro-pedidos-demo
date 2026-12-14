@@ -1,6 +1,6 @@
 # GastroPedidos · demostración pública
 
-Versión 23.4.0. Presentación interactiva con datos ficticios. No es una instalación PHP ni procesa operaciones comerciales.
+Versión 23.5.0. Presentación interactiva con datos ficticios. No es una instalación PHP ni procesa operaciones comerciales.
 
 Los productos, configuración y pedidos se guardan solo en el navegador. El panel es público y no representa autenticación real. No cargar credenciales, clientes comerciales, claves API o respaldos de producción. La ubicación es opcional y consulta Photon con las coordenadas autorizadas por el visitante; verificá la dirección antes de compartirla. No se usa ninguna API de Google en esta demo. El WhatsApp se configura para enviar únicamente mensajes de prueba claramente identificados; el usuario debe presionar Enviar dentro de WhatsApp.
 
