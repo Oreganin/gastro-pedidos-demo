@@ -232,6 +232,23 @@ html:has(.store-body dialog[open]){overflow:hidden;scrollbar-gutter:stable}
 /* Identidad configurable por comercio */
 .site-header .brand{min-width:0;max-width:46%;flex-shrink:1}.site-header .brand>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.site-header .brand img{object-fit:contain;flex-shrink:0}.admin-sidebar .brand{overflow-wrap:anywhere}.setup-notice{margin:20px auto;max-width:1100px}@media(max-width:600px){.site-header .brand{max-width:65%}.site-header .brand>span:last-child{max-width:48vw}.admin-header h1{overflow-wrap:anywhere}}
 
+.gp-strip.gp-strip{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 18px;font-size:13px;letter-spacing:normal;position:relative;z-index:45;padding:6px 12px;text-align:center}
+.gp-strip nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.gp-strip button,.gp-strip summary{font:inherit;font-weight:600;color:inherit;cursor:pointer;padding:8px;background:none;border:0;text-decoration:underline;text-underline-offset:4px}
+.gp-strip details>div{position:absolute;left:50%;transform:translateX(-50%);top:100%;width:min(92vw,380px);max-height:60vh;overflow:auto;padding:20px;text-align:left;background:#fffdf7;color:#21382e;box-shadow:0 12px 28px #132a2429;border-radius:0 0 16px 16px;line-height:1.55}
+.gp-strip details p{color:inherit;margin:6px 0}
+.gp-strip [hidden]{display:none!important}
+#plato-del-dia,#carta,#entregas,.demo-daily,.demo-menu,.store-details{scroll-margin-top:110px}
+@media(max-width:680px){.gp-strip.gp-strip{gap:0 8px;font-size:12px}.gp-strip>span:first-child{display:none}.gp-strip nav{gap:3px}.gp-strip button{padding:8px 5px}}
+gp-gallery{display:grid;align-content:center;gap:14px;min-width:0;padding:clamp(18px,3vw,36px);border-radius:26px;background:#173e32;color:#fff9eb;text-align:left}
+gp-gallery img{width:100%;aspect-ratio:5/3;object-fit:cover;border-radius:16px}
+gp-gallery img[hidden]{display:none}
+gp-gallery strong{font:500 clamp(23px,3vw,38px)/1.12 Georgia,serif;overflow-wrap:anywhere}
+gp-gallery>div{display:flex;align-items:center;gap:8px}
+gp-gallery small{margin-right:auto;font:14px system-ui;color:inherit}
+gp-gallery button{border:1px solid #fff8;background:transparent;color:inherit;border-radius:50%;width:42px;height:42px;cursor:pointer;font-size:18px}
+gp-gallery button:hover,gp-gallery button:focus-visible{background:#fff9eb;color:#173e32}
+
 .operation-board{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px;align-items:start}.operation-ticket{margin:0}.operation-ticket h2{font-size:1.2rem}.ticket-lines{list-style:none;padding:0}.ticket-lines li{padding:12px 0;border-bottom:1px solid #e9e2d7}.ticket-lines small,.admin-table small{display:block;font-size:.82rem;color:#665e55;margin-top:4px}.operation-ticket form{display:grid;gap:12px}.stock-row{display:grid;grid-template-columns:minmax(180px,1.4fr) 1fr .7fr 1.3fr auto;gap:15px;align-items:end;padding:22px 0;border-bottom:1px solid #e8dfd1}.stock-row h3{margin:0}.stock-row p{font-size:.85rem}.manual-order-row{margin:20px 0;border:1px solid #e4d7c6;border-radius:12px;padding:18px}.operation-details{margin:18px 0}.operation-details summary,details>summary{cursor:pointer;padding:12px 0;font-weight:600}.operation-preview{border:2px solid #1f6b4f}form .form-grid{margin-bottom:18px}.admin-main select[multiple]{min-height:80px}.admin-sidebar nav a{padding-block:8px}input[readonly]{background:#f5f2ec} .operation-ticket .notice{margin-block:8px;padding:10px}@media(max-width:1000px){.stock-row{grid-template-columns:1fr 1fr}.stock-row>div{grid-column:1/-1}.stock-row .button{justify-self:start}}@media(max-width:600px){.operation-board{gap:12px}.stock-row{gap:12px}.stock-row label{min-width:0}.admin-card .form-actions{align-items:stretch}.admin-table{font-size:.85rem}}@media print{.admin-sidebar,.admin-header,form,.form-actions{display:none!important}.admin-layout{display:block}.admin-card{box-shadow:none;border:1px solid #bbb;break-inside:avoid}.operation-board{display:block}.operation-ticket{margin-bottom:16px}}
 
 .admin-jump{display:none}@media(max-width:800px){.admin-sidebar nav{display:none}.admin-jump{display:flex;align-items:end;gap:12px}.admin-jump label{flex:1;margin:0;color:#e1d9cc}.admin-jump select{width:100%;max-width:100%;font-size:16px;margin-top:5px}.admin-jump button{padding:11px 14px;color:#fff;border:1px solid #ffffff50;border-radius:5px;background:transparent}.admin-sidebar{height:auto}.admin-sidebar .brand{margin-bottom:15px}}@media(max-width:600px){.admin-main .admin-card .form-grid{grid-template-columns:1fr}.admin-main .admin-card h2{font-size:24px}.admin-main select,.admin-main input,.admin-main textarea{font-size:16px}}
