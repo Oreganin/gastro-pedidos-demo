@@ -340,3 +340,59 @@ gp-gallery button:hover,gp-gallery button:focus-visible{background:#fff9eb;color
 .gp-presets strong,.gp-presets small{display:block;line-height:1.4}
 .gp-presets small{margin-top:6px}
 .appearance-presets [aria-pressed=true]{outline:2px solid var(--red)}
+
+/* Portada de la carta de demostración */
+.demo-header .gp-nav-links,.gp-hero-actions{display:flex;align-items:center;gap:16px}
+.demo-header .gp-nav-links button,.gp-hero-actions button{font:inherit;font-weight:650;cursor:pointer;background:none;border:0;color:inherit;padding:9px 0}
+.demo-header .brand-symbol{background:#ebeada;color:#183e33}
+.demo-header .cart-trigger{background:#153c30;color:#fff;border-radius:32px;padding:13px 18px}
+.demo-header .cart-trigger span{background:#fbe5ab;color:#183e33}
+.demo-store .demo-intro.photo-cover{display:flex;isolation:isolate;overflow:hidden;border-radius:24px;position:relative;align-items:end;justify-content:space-between;background:#291b14;color:white;min-height:clamp(460px,53vw,670px);padding:clamp(28px,5vw,80px);margin-block:26px}
+.demo-intro.photo-cover:after{content:'';position:absolute;inset:12px;border:1px solid #fff6;border-radius:16px;pointer-events:none}
+.demo-intro.photo-cover>div:first-child{max-width:52%;position:relative;z-index:2;pointer-events:none}
+.demo-intro.photo-cover .gp-hero-actions{pointer-events:auto}
+.demo-intro.photo-cover .demo-hero-title{font:500 clamp(58px,7.5vw,118px)/.97 Georgia,serif!important;letter-spacing:-.06em;color:white;margin:18px 0;text-wrap:balance}
+.demo-intro.photo-cover p,.demo-intro.photo-cover .intro-meta span{color:#fff;max-width:40ch;line-height:1.45}
+.demo-intro.photo-cover .eyebrow{color:#ffe2ae;letter-spacing:.16em}
+.gp-hero-actions button:first-child{background:#ffe3b6;color:#351f13;border-radius:28px;padding:14px 22px}
+.gp-hero-actions{margin:16px 0;font-size:14px}
+.demo-intro.photo-cover gp-gallery{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-end;justify-content:flex-end;padding:5%;gap:0;background:transparent}
+.demo-intro.photo-cover gp-gallery img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.demo-intro.photo-cover gp-gallery:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#20120de8,transparent 76%),linear-gradient(0deg,#1a0d08cc,transparent 74%);z-index:-1}
+.demo-intro.photo-cover gp-gallery strong,.demo-intro.photo-cover gp-gallery>div{background:#26170ee6;width:min(33%,305px);border:1px solid #ffffff40;padding:16px 22px}
+.demo-intro.photo-cover gp-gallery strong{font-size:25px;border-radius:22px 22px 0 0;border-bottom:0}
+.demo-intro.photo-cover gp-gallery strong:before{content:'HOY EN LA COCINA';display:block;font:700 10px system-ui;color:#ffdeb4;letter-spacing:.16em;margin-bottom:10px}
+.demo-intro.photo-cover gp-gallery>div{border-radius:0 0 22px 22px;padding-block:7px}
+.demo-intro.photo-cover .intro-meta span+span{display:none}
+@media(max-width:950px){.demo-header .gp-nav-links{display:none}}
+@media(max-width:700px){
+ .demo-header .cart-trigger{padding:9px 10px;font-size:11px}
+ .demo-store .demo-intro.photo-cover{padding:140px 22px 173px;min-height:575px;margin-block:14px}
+ .demo-intro.photo-cover>div:first-child{max-width:100%}
+ .demo-intro.photo-cover .demo-hero-title{font-size:clamp(38px,12vw,62px)!important;margin:10px 0}
+ .demo-intro.photo-cover p{font-size:14px;margin:6px 0}
+ .demo-intro.photo-cover gp-gallery{padding:22px}
+ .demo-intro.photo-cover gp-gallery strong,.demo-intro.photo-cover gp-gallery>div{width:100%;padding:6px 14px}
+ .demo-intro.photo-cover gp-gallery strong{font-size:21px;padding-top:13px}
+ .demo-intro.photo-cover gp-gallery:before{background:linear-gradient(0deg,#1b1009fa,#28150c88 65%,#28150c15)}
+ .gp-hero-actions{font-size:12px;gap:12px}
+ .gp-hero-actions button:first-child{padding:12px 14px}
+}
+
+.gp-short-hours{display:none}
+.demo-public-topbar.gp-strip{background:#5a1626;color:#fff;justify-content:space-between;padding-inline:5%;font-weight:700}
+.demo-public-topbar.gp-strip>span:first-child{display:none}
+@media(max-width:680px){
+ .demo-public-topbar.gp-strip{padding-inline:10px}
+ .gp-wide-hours{display:none}.gp-short-hours{display:inline}
+ .demo-public-topbar.gp-strip>span:nth-child(2){text-align:left}
+ .demo-header .admin-access{font-size:11px}
+ .demo-intro.photo-cover .demo-hero-title{max-width:10ch}
+}
+
+@media(max-width:700px){
+ .demo-wa{right:9px;bottom:12px;padding:10px 12px;font-size:11px}
+ .demo-wa:has(+.demo-order-bar){bottom:82px}
+ .demo-intro.photo-cover gp-gallery>div{padding-right:16px}
+}
+.demo-intro.photo-cover gp-gallery small{color:#fff}
